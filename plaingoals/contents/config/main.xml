@@ -6,7 +6,7 @@
     <kcfgfile name=""/>
     <group name="General">
         <entry name="goalName" type="String">
-            <default>MASTER KDE / QML</default>
+            <default>Future Goal</default>
         </entry>
         <entry name="startDate" type="String">
             <default>2026-01-01T00:00:00</default>
@@ -15,7 +15,7 @@
             <default>2027-11-25T12:00:00</default>
         </entry>
         <entry name="targetHours" type="Double">
-            <default>1000.0</default>
+            <default>10000.0</default>
         </entry>
         <entry name="loggedHours" type="Double">
             <default>0.0</default>

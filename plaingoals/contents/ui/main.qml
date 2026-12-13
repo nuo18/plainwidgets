@@ -111,10 +111,10 @@ PlasmoidItem {
             property var dl: root.getDeadlineData()
             property real progressRatio: Plasmoid.configuration.loggedHours / Math.max(1, Plasmoid.configuration.targetHours)
 
-            Text {
+            /*Text {
                 text: "-".repeat(66)
                 font.family: root.monoFont; font.pointSize: root.fontSizePt; color: root.mutedColor
-            }
+            }*/
 
             Text {
                 text: "GOAL: " + Plasmoid.configuration.goalName
