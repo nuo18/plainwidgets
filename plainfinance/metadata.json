@@ -1,0 +1,12 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "com.custom.plainfinance",
+        "Name": "Plainfinance",
+        "Description": "Compact Plainext-style stock ticker widget",
+        "Icon": "office-chart-line",
+        "Category": "Utilities",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

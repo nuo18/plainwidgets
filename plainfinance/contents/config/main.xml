@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="apiKey" type="String"><default></default></entry>
+        <entry name="ticker" type="String"><default>AAPL</default></entry>
+        <entry name="companyName" type="String"><default></default></entry>
+        <entry name="currency" type="String"><default>USD</default></entry>
+        <entry name="refreshInterval" type="Int"><default>60</default></entry>
+
+        <!-- Appearance -->
+        <entry name="cardOpacity" type="Int"><default>0</default></entry>
+        <entry name="fontFamily" type="String"><default>Monospace</default></entry>
+        <entry name="fontSize" type="Int"><default>10</default></entry>
+        <entry name="colorMain" type="String"><default>#FFFFFF</default></entry>
+        <entry name="colorSecondary" type="String"><default>#9CA3AF</default></entry>
+        <entry name="colorBar" type="String"><default>#8FB6E0</default></entry>
+        <entry name="colorUp" type="String"><default>#98C379</default></entry>
+        <entry name="colorDown" type="String"><default>#E05561</default></entry>
+    </group>
+</kcfg>
