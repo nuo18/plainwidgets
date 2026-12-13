@@ -1,12 +1,13 @@
 {
     "KPackageStructure": "Plasma/Applet",
     "KPlugin": {
-        "Id": "com.custom.plaingoals",
+        "Id": "com.github.nuo18.plaingoals",
         "Name": "Plaingoals",
         "Description": "Minimalist Plainext-style deadline and hours tracker",
         "Icon": "chronometer",
         "Category": "Utilities",
-        "Version": "1.1"
+        "Version": "1.1",
+        "Website": "https://github.com/nuo18/plainwidgets"
     },
     "X-Plasma-API-Minimum-Version": "6.0"
 }

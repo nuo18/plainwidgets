@@ -24,3 +24,8 @@ contents/ui/main.qml — Renders the desktop widget UI, runs the 1-second timer,
 contents/ui/configGeneral.qml — Builds the General settings form (goal, dates, unit checkboxes, reset button) and syncs inputs to main.xml.
 
 contents/ui/configAppearance.qml — Builds the Appearance settings form (font, size, color pickers) and syncs inputs to main.xml.
+
+Inspiration: https://github.com/highscrren-dotcom/plaintop
+Theme and Style inpiration: https://vsthemes.org/en/skins/rainmeter/41409-plainext.html
+
+

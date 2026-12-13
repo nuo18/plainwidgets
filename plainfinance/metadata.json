@@ -1,12 +1,13 @@
 {
     "KPackageStructure": "Plasma/Applet",
     "KPlugin": {
-        "Id": "com.custom.plainfinance",
+        "Id": "com.github.nuo18.plainfinance",
         "Name": "Plainfinance",
-        "Description": "Compact Plainext-style stock ticker widget",
+        "Description": "Compact Plainext-style stock widget",
         "Icon": "office-chart-line",
         "Category": "Utilities",
-        "Version": "1.0"
+        "Version": "1.0",
+        "Website": "https://github.com/nuo18/plainwidgets"
     },
     "X-Plasma-API-Minimum-Version": "6.0"
 }
